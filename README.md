@@ -1,41 +1,39 @@
 <div align="center">
   <img src="./banner.svg" alt="Yavuz Dozdoz — öğren, üret, geliştir" width="100%" />
+
+[![Computer Programming](https://img.shields.io/badge/Computer%20Programming-55E0C1?style=flat-square&logo=github&logoColor=101827)](https://github.com/yavuzdozdoz)
+[![Bozok University](https://img.shields.io/badge/Bozok%20University-FF9B7A?style=flat-square&logo=google-scholar&logoColor=101827)](https://www.bozok.edu.tr/)
+[![GitHub](https://img.shields.io/badge/GitHub-182B3A?style=flat-square&logo=github&logoColor=F4F7FB)](https://github.com/yavuzdozdoz)
+
+[Projelerim](https://github.com/yavuzdozdoz?tab=repositories) · [E-Ticaret Sitesi](https://meyotomotiv.netlify.app/)
 </div>
 
-<h1 align="center">Merhaba, ben Yavuz 👋</h1>
+## 👋 Merhaba, ben Yavuz
 
-<p align="center">
-  <strong>Bilgisayar Programcılığı öğrencisi</strong> · Bozok Üniversitesi
-  <br />
-  Yazılım geliştirme yolculuğunda öğreniyor, deniyor ve projeler üretiyorum.
-</p>
+Yozgat Bozok Üniversitesi Bilgisayar Programcılığı öğrencisiyim. Yazılım geliştirme temellerimi güçlendirirken öğrendiklerimi küçük ve gerçek projelere dönüştürüyorum. Özellikle web projeleri üzerinde çalışıyor, yeni teknolojiler öğrenerek kendimi geliştiriyorum.
 
-<p align="center">
-  <a href="https://github.com/yavuzdozdoz/Web-Site">Web-Site deposu</a>
-  ·
-  <a href="https://meyotomotiv.netlify.app/">Canlı projeyi incele</a>
-  ·
-  <a href="https://github.com/yavuzdozdoz">GitHub profilim</a>
-</p>
+## 🚀 Öne çıkan proje
 
----
+### E-Ticaret Sitesi
 
-### 🙋 Hakkımda
+Ürün ve mağaza deneyimi üzerine hazırladığım web projesi.
 
-Yozgat'ta, Bozok Üniversitesi Bilgisayar Programcılığı bölümünde eğitim alıyorum. Yazılım geliştirme temellerimi güçlendirirken öğrendiklerimi küçük ve gerçek projelere dönüştürmeye çalışıyorum.
+[Canlı siteyi ziyaret et →](https://meyotomotiv.netlify.app/) · [Proje deposu](https://github.com/yavuzdozdoz/Web-Site)
 
-### 🚀 Öne çıkan proje
+## 🧭 Öğrenme yolculuğum
 
-**[E-Ticaret Sitesi](https://github.com/yavuzdozdoz/Web-Site)** — ürün ve mağaza deneyimi üzerine hazırladığım web projesi.
+- Web projeleri geliştirerek yazılım geliştirme temellerimi pekiştiriyorum.
+- Öğrendiklerimi çalışan ve anlaşılır projelere dönüştürmeye odaklanıyorum.
+- Yeni teknolojiler ve proje fikirleri keşfetmeye devam ediyorum.
 
-[Canlı siteyi ziyaret et →](https://meyotomotiv.netlify.app/)
+## 🎓 Sertifikalarım
 
-### 🌱 Şu sıralar
+Sertifikalarımı bu bölümde paylaşacağım. Belgeler eklendikçe kurum, eğitim adı ve tamamlanma tarihiyle burada listelenecek.
 
-- Yazılım geliştirme becerilerimi adım adım ilerletiyorum.
-- Web projeleri üzerinde çalışarak öğrendiklerimi pekiştiriyorum.
-- Yeni fikirleri çalışan, anlaşılır ürünlere dönüştürmeye odaklanıyorum.
+## 🤝 İletişim
+
+Projelerimi ve çalışmalarımı [GitHub profilimden](https://github.com/yavuzdozdoz) inceleyebilirsin.
 
 ---
 
-<p align="center"><sub>Her proje yeni bir şey öğretir. Öğrenmeye ve üretmeye devam! ✨</sub></p>
+<div align="center"><sub>Her proje yeni bir şey öğretir. Öğrenmeye ve üretmeye devam! ✨</sub></div>
